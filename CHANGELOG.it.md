@@ -2,6 +2,26 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.3.0 · Il racconto dello scaldo
+
+*Update · 29 dicembre 2026*
+
+Le tue imprese e le tue disgrazie arrivano a tutto il gruppo.
+
+### Nuovo
+
+- **Morti e livelli in chat:** quando qualcuno muore o sale di livello in un'abilità, lo leggono tutti in chat, ognuno nella sua lingua. Serve Eldheim 1.3.0 a tutti.
+- **Salita di livello:** aspetto nuovo, senza icone né riquadro. Vedi il livello di prima, quello nuovo, quanto avevi già e quanto hai guadagnato.
+- **Miglioramento degli oggetti:** il nuovo elenco "Cosa cambia" mostra ogni valore prima e dopo, con il guadagno accanto.
+- **Colori sugli oggetti:** ogni tipo di danno ha il suo colore, i bonus sono verdi e i malus rossi.
+
+### Migliorato
+
+- **Ingresso in un server:** il caricamento e la fiamma compaiono appena parte il collegamento, al posto dello schermo nero.
+- **Fiamma del caricamento:** mentre aspetti si accende dal basso.
+- **Abilità:** via le icone, l'elenco è più pulito.
+- **Italiano:** "Taglio della legna" diventa "Boscaiolo" e "Disarmato" diventa "Pugni".
+
 ## 1.2.1
 
 *Hotfix · 29 dicembre 2026*

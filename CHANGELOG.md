@@ -2,6 +2,26 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.3.0 · The Skald's Tale
+
+*Update · 29 December 2026*
+
+Your deeds and your misfortunes now reach the whole group.
+
+### New
+
+- **Deaths and levels in chat:** when someone dies or raises a skill, everyone reads it in the chat, each in their own language. Everyone needs Eldheim 1.3.0.
+- **Level up:** a new look without icons or boxes. You see the old level, the new one, what you already had and what you gained.
+- **Upgrading items:** a new "What changes" list shows each value before and after, with the gain next to it.
+- **Colours on items:** every damage type has its own colour, bonuses are green and penalties are red.
+
+### Improved
+
+- **Joining a server:** the loading screen and the flame appear as soon as the connection starts, instead of a black screen.
+- **Loading flame:** it now lights up from the bottom while you wait.
+- **Skills:** no more icons, for a cleaner list.
+- **Italian:** "Taglio della legna" is now "Boscaiolo" and "Disarmato" is now "Pugni".
+
 ## 1.2.1
 
 *Hotfix · 29 December 2026*
