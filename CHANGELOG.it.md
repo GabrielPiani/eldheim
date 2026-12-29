@@ -2,6 +2,17 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.2.1
+
+*Hotfix · 29 dicembre 2026*
+
+Una correzione veloce per la targhetta dei livelli.
+
+### Corretto
+
+- **Salita di livello:** dopo aver aperto la mappa, il fondo dorato poteva coprire solo le prime lettere. Ora è sempre largo quanto tutto il testo.
+- **Codice di ingresso e giocatori che entrano o escono:** poteva capitare lo stesso errore, corretto anche qui.
+
 ## 1.2.0 · La via di casa
 
 *Update · 29 dicembre 2026*

@@ -2,6 +2,17 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.2.1
+
+*Hotfix · 29 December 2026*
+
+A quick fix for the level up plaque.
+
+### Fixed
+
+- **Level up:** after opening the map, the gold background could cover only the first few letters. It now always fits the whole text.
+- **Join code and players joining or leaving:** the same mistake could happen here, and is fixed too.
+
 ## 1.2.0 · The Way Home
 
 *Update · 29 December 2026*
