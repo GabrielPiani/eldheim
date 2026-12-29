@@ -2,6 +2,24 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.2.0 · The Way Home
+
+*Update · 29 December 2026*
+
+New main menu, pause screen and loading screen, all in the same Eldheim style.
+
+### New
+
+- **Loading screen:** a small house by the lake at dusk, the name of your world and a tip. When a new world is being created, the Eldheim flame fills up with the real progress.
+- **Main menu:** the logo at the top, your choices in a single row at the bottom and the campfire in full view.
+- **Pause:** no more window. The game darkens and only the flame and your choices remain, just like Quit and Log out.
+
+### Improved
+
+- **Cinematics** open in the centre of the main menu.
+- **Quit and Log out:** the background is a little darker, so the text is easier to read in daylight.
+- **While you sleep,** the Eldheim flame replaces the spinning hammer.
+
 ## 1.1.1
 
 *Patch · 29 December 2026*

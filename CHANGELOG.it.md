@@ -2,6 +2,24 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.2.0 · La via di casa
+
+*Update · 29 dicembre 2026*
+
+Menu principale, pausa e caricamento nuovi, tutti nello stesso stile di Eldheim.
+
+### Nuovo
+
+- **Caricamento:** una casetta sul lago all'imbrunire, il nome del tuo mondo e un consiglio. Quando si crea un mondo nuovo, la fiamma di Eldheim si riempie con l'avanzamento vero.
+- **Menu principale:** il logo in alto, le voci in una sola fila in basso e il falò in piena vista.
+- **Pausa:** niente più finestra. Il gioco si scurisce e restano solo la fiamma e le voci, come in Esci e Disconnetti.
+
+### Migliorato
+
+- **I filmati** si aprono al centro del menu principale.
+- **Esci e Disconnetti:** lo sfondo è un po' più scuro, così di giorno si legge meglio.
+- **Mentre dormi,** al posto del martelletto che gira c'è la fiamma di Eldheim.
+
 ## 1.1.1
 
 *Patch · 29 dicembre 2026*
