@@ -29,6 +29,8 @@
 
 Il launcher trova Valheim da solo, installa quello che serve e avvisa quando esce una versione nuova. Il file non è firmato, quindi Windows può mostrare un avviso.
 
+Vuoi provare le novità in anticipo? Premi **Prova le Beta** nel launcher. Possono avere errori, e puoi tornare indietro quando vuoi.
+
 Preferisci farlo a mano? Scarica lo zip dall'[ultima versione](https://github.com/GabrielPiani/eldheim/releases/latest) e segui il `LEGGIMI.txt`.
 
 ## Requisiti

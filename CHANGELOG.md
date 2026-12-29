@@ -2,6 +2,20 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.3.1
+
+*Patch · 30 December 2026*
+
+You can now try new things early, and a stuck key no longer blocks your chests.
+
+### New
+
+- **Betas in the launcher:** press "Try the betas" to get new versions before everyone else, and "Leave the betas" to go back.
+
+### Fixed
+
+- **Split window opening on every click:** if you switched window while holding Shift, the game could believe it was still pressed. Eldheim now releases it by itself. The same goes for Ctrl and Alt.
+
 ## 1.3.0 · The Skald's Tale
 
 *Update · 29 December 2026*

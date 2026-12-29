@@ -2,6 +2,20 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.3.1
+
+*Patch · 30 dicembre 2026*
+
+Ora puoi provare le novità in anticipo, e un tasto incollato non blocca più le casse.
+
+### Nuovo
+
+- **Beta nel launcher:** premi "Prova le Beta" per avere le versioni nuove prima di tutti, e "Esci dalle Beta" per tornare indietro.
+
+### Corretto
+
+- **Finestra Dividi a ogni clic:** cambiando finestra con Shift premuto, il gioco poteva crederlo ancora premuto. Ora Eldheim lo rilascia da sola. Vale anche per Ctrl e Alt.
+
 ## 1.3.0 · Il racconto dello scaldo
 
 *Update · 29 dicembre 2026*

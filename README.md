@@ -29,6 +29,8 @@
 
 The launcher finds Valheim by itself, installs what is needed and tells you when a new version is out. The file is not signed, so Windows may show a warning.
 
+Want to try new things early? Press **Try the betas** in the launcher. They may have bugs, and you can go back whenever you like.
+
 Prefer to do it by hand? Download the zip from the [latest release](https://github.com/GabrielPiani/eldheim/releases/latest) and follow `README.txt`.
 
 ## Requirements
