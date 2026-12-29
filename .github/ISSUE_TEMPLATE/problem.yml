@@ -1,0 +1,33 @@
+name: Report a problem / Segnala un problema
+description: Something does not work as it should / Qualcosa non funziona come dovrebbe
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? / Cosa succede?
+      description: Tell us what you were doing and what you expected. A picture helps. / Racconta cosa facevi e cosa ti aspettavi. Una foto aiuta.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Eldheim version / Versione di Eldheim
+      description: Bottom right in the game menu. / In basso a destra nel menu del gioco.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How were you playing? / Come giocavi?
+      options: [Solo / Da solo, Host / Ospitavo io, Guest / Ospite di altri, Dedicated server / Server dedicato]
+    validations:
+      required: true
+  - type: input
+    id: other
+    attributes:
+      label: Other mods or a controller? / Altre mod o controller?
+  - type: markdown
+    attributes:
+      value: Do not attach saves, passwords or personal data. / Non allegare salvataggi, password o dati personali.
