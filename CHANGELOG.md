@@ -2,6 +2,37 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.1.0 · The Hunt
+
+*Update · 29 December 2026*
+
+A new crosshair, arrows always in sight, one-click sorting and faster menus.
+
+### New
+
+- **Crosshair:** a clean dot. Draw the bow and a ring tightens around it, turning yellow at full draw.
+- **Arrows and bolts:** next to your character you see how many you carry in total, and which kind is ready.
+- **Crossbow, sneaking and stagger** now have indicators in the Eldheim style.
+- **Sort button** for your bag and for chests. Your 1-8 bar and what you wear stay where they are.
+- **Controls** are now a vertical list on the right, with mouse and key icons.
+- **Level up:** large, yellow and below the compass.
+
+### Improved
+
+- **One style everywhere:** arrows, controls, messages, merchant, trophies, signs, runestones and dialogue now share the same frames, buttons and colours.
+- **Build menu:** cleaner list, and pop-ups wait until you close it.
+- **Items you pick up** appear beside your character, on the left.
+- **Take all and Place stacks** are now icon buttons.
+- **Mouse wheel** much faster in settings, crafting, skills, compendium and characters.
+- The new crosshair can be turned off in Settings, HUD.
+
+### Fixed
+
+- Closing the inventory no longer shows the game's old crafting panel.
+- Button names in the inventory no longer end up behind items.
+- Build categories no longer shrink after changing language.
+- Scroll bars can now be dragged with the mouse.
+
 ## 1.0.0 · The House of Fire
 
 *29 December 2026*

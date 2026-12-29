@@ -2,6 +2,37 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.1.0 · La caccia
+
+*Update · 29 dicembre 2026*
+
+Un mirino nuovo, le frecce sempre sott'occhio, il riordino con un clic e menu più veloci.
+
+### Nuovo
+
+- **Mirino:** un punto pulito. Quando tendi l'arco un anello si stringe attorno, e a carica piena diventa giallo.
+- **Frecce e dardi:** accanto al personaggio vedi quanti ne hai in tutto e quale tipo è pronto.
+- **Balestra, furtività e stordimento** hanno indicatori nello stile di Eldheim.
+- **Tasto Riordina** per lo zaino e per le casse. La barra 1-8 e ciò che indossi restano al loro posto.
+- **Comandi** in un elenco verticale a destra, con le icone di mouse e tasti.
+- **Salita di livello:** grande, gialla e sotto la bussola.
+
+### Migliorato
+
+- **Un solo stile ovunque:** frecce, comandi, messaggi, mercante, trofei, cartelli, pietre runiche e dialoghi hanno le stesse cornici, gli stessi tasti e gli stessi colori.
+- **Menu di costruzione:** elenco più pulito, e gli avvisi aspettano che tu lo chiuda.
+- **Gli oggetti raccolti** compaiono accanto al personaggio, a sinistra.
+- **Prendi tutto e Deposita oggetti** ora sono tasti con icona.
+- **Rotella del mouse** molto più veloce in impostazioni, creazione, abilità, compendio e personaggi.
+- Il mirino nuovo si può spegnere in Impostazioni, HUD.
+
+### Corretto
+
+- Chiudendo l'inventario non si vede più il vecchio pannello di creazione del gioco.
+- I nomi dei tasti nell'inventario non finiscono più dietro agli oggetti.
+- Le categorie di costruzione non si rimpiccioliscono più dopo il cambio di lingua.
+- Le barre di scorrimento ora si trascinano con il mouse.
+
 ## 1.0.0 · La casa del fuoco
 
 *29 dicembre 2026*
