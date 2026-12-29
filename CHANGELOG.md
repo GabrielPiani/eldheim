@@ -2,6 +2,19 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.1.1
+
+*Patch · 29 December 2026*
+
+Four details that still looked out of place now match the rest.
+
+### Improved
+
+- **Quit and Log out:** no more window. The game darkens and only the Eldheim flame, the question and your two answers remain.
+- **Level up:** now a gold plaque with dark text, the only bright one, so you cannot miss it.
+- **Join code:** its own plaque below the compass. If you level up at the same time, the two no longer overlap.
+- **What you look at:** doors, chests, portals and signs show their name in a small plaque, with the key drawn as in the controls list.
+
 ## 1.1.0 · The Hunt
 
 *Update · 29 December 2026*

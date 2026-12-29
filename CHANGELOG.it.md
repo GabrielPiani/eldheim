@@ -2,6 +2,19 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.1.1
+
+*Patch · 29 dicembre 2026*
+
+Quattro dettagli ancora fuori posto ora sono in linea con tutto il resto.
+
+### Migliorato
+
+- **Esci e Disconnetti:** niente più finestra. Il gioco si scurisce e restano solo la fiamma di Eldheim, la domanda e le due risposte.
+- **Salita di livello:** ora è una targhetta oro con scritte scure, l'unica chiara, così non ti sfugge.
+- **Codice di ingresso:** ha la sua targhetta sotto la bussola. Se intanto sali di livello, le due non si sovrappongono.
+- **Quello che guardi:** porte, casse, portali e cartelli mostrano il nome in una piccola targhetta, con il tasto disegnato come nell'elenco dei comandi.
+
 ## 1.1.0 · La caccia
 
 *Update · 29 dicembre 2026*
