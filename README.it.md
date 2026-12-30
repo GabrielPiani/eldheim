@@ -11,13 +11,16 @@
 ## Cosa cambia
 
 - **Un solo stile** per menu, personaggi, mondi, caricamento e partita
-- **Cinque slot** per l'equipaggiamento, fuori dallo zaino
+- **Equipaggiamento** fuori dallo zaino, con il tuo personaggio dal vivo al centro e una **faretra** per le frecce
+- **Schede degli oggetti** che dicono contro quali creature un'arma è forte o debole
+- **Caricamenti rapidi** quando entri nel mondo e usi i portali
 - **Casse più comode:** pile da 100, deposito rapido, creazione e costruzione con i materiali vicini
 - **Mappa e bussola** con 16 segnalibri, distanze e amici colorati
 - **Chat** con canali Tutti, Vicini e Sussurro, e chat vocale tra giocatori vicini
 - **Gruppo** che si forma da solo con chi ti è vicino, con vita e soprannomi
-- **Costruzione** con casse e mobili che si allineano tra loro
+- **Costruzione** con mobili che si allineano da soli e travi che si chiudono bene
 - **Grafica** in quattro livelli, con luci e colori regolabili
+- **Impostazioni chiare**, con un interruttore per quelle avanzate
 - **Creature** con nomi della tradizione norrena, e testi italiani rivisti
 
 | In gioco | Casse e zaino | Mappa |

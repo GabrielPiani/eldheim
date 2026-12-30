@@ -2,6 +2,52 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.5.0 · Prima luce
+
+*Update · 30 dicembre 2026*
+
+Una faretra al fianco, interfaccia rifatta, schermate iniziali nuove e caricamenti molto più rapidi.
+
+### Da sapere
+
+- **Conviene aggiornare tutti:** faretra, nuovi aspetti e ping tra giocatori li vede solo chi ha la 1.5.0.
+- **Faretra:** se disinstalli Eldheim o torni a una versione precedente la perdi. Le frecce restano nello zaino. Non lasciarne una a terra o in una cassa dove gioca qualcuno senza la 1.5.0.
+
+### Nuovo
+
+- **Faretra:** si crea al banco da lavoro e ha il suo slot. Tiene 100 frecce o dardi, poi 200 e 300 migliorandola con bronzo e argento. Si vede quanto è piena, e la mano prende ogni freccia da lì.
+- **Caricamenti rapidi:** entri nel mondo ed esci dai portali appena intorno a te è tutto pronto. Sul PC di prova i portali lontani sono passati da 8 secondi a circa 3.
+- **Schermate iniziali nuove:** personaggi, aspetto, mondi, server e salvataggi in un unico stile. Ogni mondo mostra la parte che il tuo personaggio ha esplorato.
+- **Il tuo aspetto:** la foto di ogni taglio, barba e pittura di guerra sul tuo personaggio, con colori separati per barba, sopracciglia e occhi. Si cambiano anche i personaggi che hai già.
+- **Equipaggiamento:** il tuo personaggio dal vivo al centro di quello che indossa, con la faretra e le sue frecce sotto.
+- **Forte e debole contro:** la scheda di un'arma mostra quali creature subiscono più o meno danni. Solo quelle che hai già sconfitto.
+- **Caselle bloccate:** il lucchetto protegge le caselle da 1 a 8, e con Alt + clic blocchi una casella qualsiasi: riordino e deposito non la toccano.
+- **Bottino subito:** il corpo svanisce dopo mezzo secondo e lascia gli oggetti. Con i boss dopo 3 secondi.
+- **Schermata connessione:** F2 mostra il ping vero con il server, l'ultimo minuto e quello degli altri giocatori.
+- **Costruire:** letti, tavoli e casse si allineano anche a pavimenti e muri, e N sceglie il lato. Tronchi, travi e pali si chiudono bene dove si incontrano. Il martello parte da Ripara.
+- **Impostazioni avanzate:** un interruttore mostra ogni dettaglio. Spento, vedi solo quello che serve.
+
+### Migliorato
+
+- **Impostazioni:** nomi più chiari e sei sezioni: Gioco, Grafica, Audio, Chat vocale, Comandi, Interfaccia. I tasti di Eldheim ora stanno con tutti gli altri.
+- **Interfaccia:** schede degli oggetti, creazione, negozi e barra in basso più puliti, con icone al posto delle parole e finestre più scure e leggibili.
+- **Regole uguali per tutti:** voce fino a 30 metri, gruppo entro 60, casse vicine entro 20. Non si possono più cambiare.
+- **Suoni:** se ne sentono insieme il doppio, così negli scontri affollati se ne perdono meno.
+- **Prestazioni:** Eldheim fa meno lavoro a ogni fotogramma.
+- **Mantelli:** si appoggiano sulla faretra e si scostano quando prendi una freccia.
+
+### Corretto
+
+- **Impostazioni, Annulla:** ora riporta com'era ogni voce di Eldheim.
+- **Travi dei tetti:** nei tetti di legno a 45 gradi la trave è in linea tra il pezzo dritto e quello ad angolo.
+- **Mondo salvato:** il dischetto del gioco non compare più dietro la scritta.
+
+### Problemi noti
+
+- Faretra, caricamenti rapidi e nuova interfaccia sono provati su un solo PC, non ancora tra due PC.
+- Le nuove schermate non sono state provate con il controller.
+- La balestra usa i dardi della faretra ma non ha un movimento nuovo.
+
 ## 1.4.0 · Spalla a spalla
 
 *Update · 30 dicembre 2026*

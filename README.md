@@ -11,13 +11,16 @@
 ## What changes
 
 - **One style** for menus, characters, worlds, loading screens and gameplay
-- **Five equipment slots** outside the inventory
+- **Equipment** outside the inventory, with your character live in the middle and a **quiver** for your arrows
+- **Item cards** that tell you which creatures a weapon is strong or weak against
+- **Faster loading** when you enter the world and use portals
 - **Better chests:** stacks of 100, quick store, crafting and building with nearby materials
 - **Map and compass** with 16 markers, distances and coloured friends
 - **Chat** with Everyone, Nearby and Whisper channels, and voice chat between nearby players
 - **Group** that forms by itself with whoever is near you, with health and nicknames
-- **Building** with chests and furniture that line up with each other
+- **Building** with furniture that lines up by itself and beams that close neatly
 - **Graphics** in four quality levels, with adjustable light and colours
+- **Clear settings**, with a switch for the advanced ones
 - **Creatures** with names from Norse tradition
 
 | In game | Chests and inventory | Map |

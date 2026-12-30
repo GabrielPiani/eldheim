@@ -2,6 +2,52 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.5.0 · First Light
+
+*Update · 30 December 2026*
+
+A quiver on your hip, a redrawn interface, new start screens and much faster loading.
+
+### Good to know
+
+- **Everyone should update:** quiver, new looks and ping between players are only seen by those who have 1.5.0.
+- **Quiver:** if you uninstall Eldheim or go back to an older version you lose it. The arrows stay in your bag. Don't leave one on the ground or in a chest where someone without 1.5.0 plays.
+
+### New
+
+- **Quiver:** craft it at the workbench and wear it in its own slot. It holds 100 arrows or bolts, then 200 and 300 when upgraded with bronze and silver. You can see how full it is, and your hand takes each arrow from it.
+- **Faster loading:** you enter the world and leave portals as soon as everything around you is ready. On our test PC, distant portals went from 8 seconds to about 3.
+- **New start screens:** characters, look, worlds, servers and saves in one style. Each world shows the part your character has explored.
+- **Your look:** pictures of every hair style, beard and war paint on your own character, with separate colours for beard, eyebrows and eyes. Existing characters can be changed too.
+- **Equipment:** your character stands live in the middle of what they wear, with the quiver and its arrows below.
+- **Weak and strong against:** a weapon's card shows which creatures take more or less damage from it. Only creatures you have already defeated.
+- **Locked slots:** the padlock protects slots 1 to 8, and Alt + click locks any single slot, so sorting and storing leave it alone.
+- **Loot at once:** the body fades after half a second and leaves its items. After 3 seconds for bosses.
+- **Connection panel:** F2 shows your real ping to the server, the last minute, and the other players' ping.
+- **Building:** beds, tables and chests line up with floors and walls too, and N picks the side. Logs, beams and poles close neatly where they meet. The hammer starts on Repair.
+- **Advanced settings:** one switch shows every detail. Turned off, you only see what you need.
+
+### Improved
+
+- **Settings:** clearer names and six sections: Game, Graphics, Audio, Voice chat, Controls, Interface. Eldheim's keys are now with all the others.
+- **Interface:** cleaner item cards, crafting, shops and bottom bar, with icons instead of words and darker, easier to read windows.
+- **Same rules for everyone:** voices up to 30 metres, group within 60, nearby chests within 20. They can no longer be changed.
+- **Sound:** twice as many sounds can play together, so fewer go missing in busy fights.
+- **Performance:** Eldheim does less work on every frame.
+- **Capes:** they rest on the quiver and move aside when you reach for an arrow.
+
+### Fixed
+
+- **Settings, Cancel:** it now puts back every Eldheim option.
+- **Roof beams:** on 45 degree wooden roofs the beam lines up between the straight piece and the corner piece.
+- **World saved:** the game's floppy disk no longer shows behind the message.
+
+### Known issues
+
+- Quiver, faster loading and the new interface have been tested on one PC, not yet between two PCs.
+- The new screens have not been tested with a controller.
+- The crossbow uses the bolts in the quiver but has no new movement.
+
 ## 1.4.0 · Shoulder to Shoulder
 
 *Update · 30 December 2026*
