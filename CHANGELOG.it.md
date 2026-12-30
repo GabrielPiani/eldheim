@@ -2,6 +2,28 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.5.1
+
+*Patch · 30 dicembre 2026*
+
+L'arco si tende mentre miri, frecce a colpo d'occhio, cielo aperto e una prima persona da attivare quando vuoi.
+
+### Nuovo
+
+- **Prima persona:** una visuale in più, il gioco parte sempre in terza persona. Premi H, oppure avvicina la visuale fino in fondo, aspetta un attimo e dai un altro scatto di rotella. Vedi le tue braccia, l'arma e lo scudo. Tasto, ampiezza e interruttore sono in Impostazioni, Gioco.
+- **Frecce a colpo d'occhio:** mentre miri, dalla faretra si apre un piccolo ventaglio di frecce con quante ne restano. Sotto le 10 le vedi una per una.
+
+### Migliorato
+
+- **Tendere l'arco:** corda, mano e braccio ora seguono il cerchietto intorno al mirino e arrivano al massimo insieme a lui.
+- **Armi sulla schiena:** archi, armi e scudi stanno appoggiati e centrati quando li riponi con R. Coltelli e attrezzi stanno al fianco.
+- **Cielo aperto:** il grande albero sopra il mondo è nascosto. Per rivederlo: Impostazioni, Grafica, Cielo.
+
+### Problemi noti
+
+- La prima persona non è stata provata in nave, nuotando, cavalcando, dormendo o con il controller.
+- Le novità di questa versione sono provate su un solo PC, non ancora tra due PC.
+
 ## 1.5.0 · Prima luce
 
 *Update · 30 dicembre 2026*

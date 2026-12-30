@@ -2,6 +2,28 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.5.1
+
+*Patch · 30 December 2026*
+
+Bows that draw as you aim, arrows at a glance, an open sky and an optional first person view.
+
+### New
+
+- **First person:** an extra view, the game still starts in third person. Press H, or zoom all the way in, wait a moment and scroll once more. You see your own arms, weapon and shield. Key, width and on/off are in Settings, Game.
+- **Arrows at a glance:** while you aim, a small fan of arrows opens from your quiver with how many are left. Below 10 you see them one by one.
+
+### Improved
+
+- **Drawing a bow:** string, hand and arm now follow the ring around the crosshair, and reach full draw together with it.
+- **Weapons on your back:** bows, weapons and shields rest flat and centred when you put them away with R. Knives and tools hang at your side.
+- **Open sky:** the great tree above the world is hidden. To see it again: Settings, Graphics, Sky.
+
+### Known issues
+
+- First person has not been tested while sailing, swimming, riding, sleeping or with a controller.
+- The changes in this version have been tested on one PC, not yet between two PCs.
+
 ## 1.5.0 · First Light
 
 *Update · 30 December 2026*

@@ -13,6 +13,7 @@
 - **One style** for menus, characters, worlds, loading screens and gameplay
 - **Equipment** outside the inventory, with your character live in the middle and a **quiver** for your arrows
 - **Item cards** that tell you which creatures a weapon is strong or weak against
+- **First person** as an extra view, whenever you want it
 - **Faster loading** when you enter the world and use portals
 - **Better chests:** stacks of 100, quick store, crafting and building with nearby materials
 - **Map and compass** with 16 markers, distances and coloured friends
