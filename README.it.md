@@ -14,7 +14,9 @@
 - **Cinque slot** per l'equipaggiamento, fuori dallo zaino
 - **Casse più comode:** pile da 100, deposito rapido, creazione e costruzione con i materiali vicini
 - **Mappa e bussola** con 16 segnalibri, distanze e amici colorati
-- **Chat** con canali Tutti, Vicini e Sussurro
+- **Chat** con canali Tutti, Vicini e Sussurro, e chat vocale tra giocatori vicini
+- **Gruppo** che si forma da solo con chi ti è vicino, con vita e soprannomi
+- **Costruzione** con casse e mobili che si allineano tra loro
 - **Grafica** in quattro livelli, con luci e colori regolabili
 - **Creature** con nomi della tradizione norrena, e testi italiani rivisti
 

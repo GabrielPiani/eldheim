@@ -2,6 +2,31 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.4.0 · Shoulder to Shoulder
+
+*Update · 30 December 2026*
+
+Talk to whoever is near you, see how they are doing, and build in straight lines.
+
+### Good to know
+
+- **Everyone should update:** voices are only heard between players with Eldheim 1.4.0.
+- **Use headphones** for voice chat, or the others may hear themselves.
+
+### New
+
+- **Voice chat:** hold Z to talk to players within 30 metres. You hear where they are, and voices change in a house, in a cave or behind a wall. Microphone and volumes are in Settings, Audio.
+- **Group:** whoever is near you appears on the left with their health, no longer above their head. You choose the distance, up to 60 metres.
+- **Nicknames:** give other players the name you prefer, in Settings, HUD. Only you see it.
+- **Straight placement:** chests and furniture line up with the ones already there. While placing, N turns it off and on.
+- **X:** when you sit down, what you hold goes on your back until you stand up.
+- **Hit mark:** the crosshair tells you when an arrow hits.
+
+### Improved
+
+- **Quicker hits:** a creature takes your hit at once if no other player is within 20 metres of it. If a friend is close to it, a short delay can remain.
+- **Black window:** it no longer opens next to the game.
+
 ## 1.3.1
 
 *Patch · 30 December 2026*

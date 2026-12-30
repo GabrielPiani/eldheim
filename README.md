@@ -14,7 +14,9 @@
 - **Five equipment slots** outside the inventory
 - **Better chests:** stacks of 100, quick store, crafting and building with nearby materials
 - **Map and compass** with 16 markers, distances and coloured friends
-- **Chat** with Everyone, Nearby and Whisper channels
+- **Chat** with Everyone, Nearby and Whisper channels, and voice chat between nearby players
+- **Group** that forms by itself with whoever is near you, with health and nicknames
+- **Building** with chests and furniture that line up with each other
 - **Graphics** in four quality levels, with adjustable light and colours
 - **Creatures** with names from Norse tradition
 

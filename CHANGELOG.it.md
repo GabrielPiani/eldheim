@@ -2,6 +2,31 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.4.0 · Spalla a spalla
+
+*Update · 30 dicembre 2026*
+
+Parli con chi ti è vicino, vedi come sta e costruisci in linea retta.
+
+### Da sapere
+
+- **Conviene aggiornare tutti:** la voce si sente solo tra chi ha Eldheim 1.4.0.
+- **Usate le cuffie** per la chat vocale, altrimenti gli altri possono risentire la propria voce.
+
+### Nuovo
+
+- **Chat vocale:** tieni premuto Z per parlare con chi è entro 30 metri. Senti da dove arriva la voce, e cambia in casa, in grotta o dietro un muro. Microfono e volumi sono in Impostazioni, Audio.
+- **Gruppo:** chi ti è vicino compare a sinistra con la sua vita, non più sopra la testa. Scegli tu la distanza, fino a 60 metri.
+- **Soprannomi:** dai agli altri giocatori il nome che preferisci, in Impostazioni, HUD. Lo vedi solo tu.
+- **Piazzamento dritto:** casse e mobili si allineano a quelli già messi. Mentre piazzi, N lo spegne e lo riaccende.
+- **X:** quando ti siedi, quello che hai in mano va sulla schiena finché non ti alzi.
+- **Segno del colpo:** il mirino ti dice quando una freccia va a segno.
+
+### Migliorato
+
+- **Colpi più pronti:** il mostro riceve subito il colpo se nessun altro giocatore è entro 20 metri da lui. Se un amico gli è vicino, può restare un piccolo ritardo.
+- **Finestra nera:** non si apre più accanto al gioco.
+
 ## 1.3.1
 
 *Patch · 30 dicembre 2026*
