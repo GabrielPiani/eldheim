@@ -2,6 +2,21 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.5.3
+
+*Patch · 31 December 2026*
+
+You now walk up the wooden ladder instead of hopping.
+
+### Fixed
+
+- **Wood ladder:** your character climbs it step by step, without the small jumps the game makes every half second. You can stop halfway without sliding, and ladders you have already built work too.
+
+### Known issues
+
+- Tested on one PC, not yet between two PCs or with a controller. Jumping and fighting on the ladder have not been tested.
+- The steep grausten stairs still make you hop, as in the original game.
+
 ## 1.5.2
 
 *Hotfix · 31 December 2026*

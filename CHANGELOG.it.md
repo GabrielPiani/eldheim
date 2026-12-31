@@ -2,6 +2,21 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.5.3
+
+*Patch · 31 dicembre 2026*
+
+La scala a pioli di legno ora si sale camminando, senza saltini.
+
+### Corretto
+
+- **Scala a pioli di legno:** il personaggio la sale un passo alla volta, senza i piccoli salti che il gioco fa ogni mezzo secondo. Puoi fermarti a metà senza scivolare, e vale anche per le scale già costruite.
+
+### Problemi noti
+
+- Provata su un solo PC, non ancora tra due PC né con il controller. Non sono stati provati salti e combattimenti sulla scala.
+- Sulle scale di grigietra ripide si saltella ancora, come nel gioco originale.
+
 ## 1.5.2
 
 *Hotfix · 31 dicembre 2026*
