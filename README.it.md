@@ -13,7 +13,6 @@
 - **Un solo stile** per menu, personaggi, mondi, caricamento e partita
 - **Equipaggiamento** fuori dallo zaino, con il tuo personaggio dal vivo al centro e una **faretra** per le frecce
 - **Schede degli oggetti** che dicono contro quali creature un'arma è forte o debole
-- **Prima persona** come visuale in più, quando vuoi
 - **Caricamenti rapidi** quando entri nel mondo e usi i portali
 - **Casse più comode:** pile da 100, deposito rapido, creazione e costruzione con i materiali vicini
 - **Mappa e bussola** con 16 segnalibri, distanze e amici colorati

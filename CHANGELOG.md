@@ -2,6 +2,31 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 1.5.2
+
+*Hotfix · 31 December 2026*
+
+Bows drawn properly, capes that hang still and clearer weapon bonuses.
+
+### Good to know
+
+- **First person:** it is off in this version, while we work on it. The H key does nothing and its options are hidden.
+
+### Improved
+
+- **Weak and strong against:** you now see it before you craft or upgrade a weapon too. When a weapon does the same damage to every creature you have defeated, its card says so instead of showing nothing.
+- **Arrows left:** while you aim you see the icon of the arrow in use and how many are left. It replaces the fan of arrows.
+
+### Fixed
+
+- **Drawing a bow:** the hand no longer pulls too far back. The arrow rests on the fist, its tip stays in front of the bow, and the string no longer looks double.
+- **Looking up with a bow:** the arrow and string no longer float in the air when the camera gets too close to show your character.
+- **Capes:** they no longer tremble with weapons or shields on your back.
+
+### Known issues
+
+- The changes in this version have been tested on one PC, not yet between two PCs.
+
 ## 1.5.1
 
 *Patch · 30 December 2026*

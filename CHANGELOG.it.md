@@ -2,6 +2,31 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 1.5.2
+
+*Hotfix · 31 dicembre 2026*
+
+L'arco si tende come si deve, il mantello sta fermo e i bonus delle armi sono più chiari.
+
+### Da sapere
+
+- **Prima persona:** in questa versione è spenta, mentre ci lavoriamo. Il tasto H non fa niente e le sue opzioni sono nascoste.
+
+### Migliorato
+
+- **Forte e debole contro:** ora si vede anche prima di creare o migliorare un'arma. Se un'arma fa lo stesso danno a tutti i mostri che hai sconfitto, la scheda lo dice invece di non mostrare niente.
+- **Frecce rimaste:** mentre miri vedi l'icona della freccia in uso e quante ne restano. Prende il posto del ventaglio di frecce.
+
+### Corretto
+
+- **Tendere l'arco:** la mano non tira più troppo indietro. La freccia poggia sul pugno, la punta resta davanti all'arco e il filo non sembra più doppio.
+- **Mirare in alto con l'arco:** freccia e filo non restano più sospesi in aria quando la visuale è troppo vicina per mostrare il personaggio.
+- **Mantelli:** non tremano più con armi o scudi sulla schiena.
+
+### Problemi noti
+
+- Le novità di questa versione sono provate su un solo PC, non ancora tra due PC.
+
 ## 1.5.1
 
 *Patch · 30 dicembre 2026*
